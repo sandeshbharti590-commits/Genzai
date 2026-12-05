@@ -1,1 +1,115 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameVerse</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#0b0e1b;
+ color:white;
+}
+header{
+ padding:20px;
+ background:#171b35;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:25px;font-weight:bold;color:#9b8cff}
+nav a{color:white;text-decoration:none;margin-left:12px}
+.hero{
+ padding:65px 22px;
+ background:linear-gradient(135deg,#29205c,#10152c);
+}
+.hero h1{font-size:48px;margin:10px 0}
+.hero h1 span{color:#9b8cff}
+.hero p{color:#ccc;line-height:1.6}
+button{
+ background:#7965ff;
+ color:white;
+ border:0;
+ padding:13px 22px;
+ border-radius:10px;
+ font-size:16px;
+}
+main{padding:25px 18px}
+.games{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+}
+.card{
+ background:#191e36;
+ border:1px solid #303657;
+ padding:20px 12px;
+ border-radius:15px;
+ text-align:center;
+}
+.icon{font-size:38px}
+.card p{color:#aaa;font-size:13px}
+footer{text-align:center;padding:25px;color:#aaa}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">GAMEVERSE</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#games">Games</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <h1>Play Beyond<br><span>Limits.</span></h1>
+ <p>Welcome to GameVerse! Explore games, complete challenges and have fun.</p>
+ <button onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
+ Explore Games
+ </button>
+</section>
+
+<main id="games">
+ <h2>Explore Games 🎮</h2>
+
+ <div class="games">
+
+  <div class="card">
+   <div class="icon">🏎️</div>
+   <h3>Racing</h3>
+   <p>Speed and adventure</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🧠</div>
+   <h3>Quiz</h3>
+   <p>Test your knowledge</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🧩</div>
+   <h3>Puzzle</h3>
+   <p>Challenge your mind</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">⚡</div>
+   <h3>Action</h3>
+   <p>Exciting challenges</p>
+  </div>
+
+ </div>
+</main>
+
+<footer>
+ © 2026 GameVerse | All Rights Reserved
+</footer>
+
+</body>
+</html>
